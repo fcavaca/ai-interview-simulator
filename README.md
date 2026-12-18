@@ -26,4 +26,4 @@ The study notes were written from the full transcripts of the course materials:
 - Anthropic Academy, *AI Capabilities and Limitations* (Coursera)
 - 24 IBM Technology videos (LLMs, transformers, context windows, hallucinations, embeddings, vector databases, RAG, prompt vs context engineering, tool calling, MCP, agents, skills, memory, reasoning models, AI stack, prompt injection, benchmarks, LLM-as-a-judge, explainable AI, synthetic data, use-case selection, business rules vs agents)
 
-The notes are summaries in our own words with links to each original video. The raw transcripts are not redistributed.
+The notes are summaries in my own words with links to each original video. The raw transcripts are not redistributed.
